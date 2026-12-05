@@ -78,7 +78,10 @@ p { margin: 0 0 1rem; }
   list-style: none;
 }
 .profiles a {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: .42rem;
+  min-height: 2.5rem;
   padding: .44rem .85rem;
   border: 1px solid var(--rule);
   border-radius: .4rem;
@@ -88,6 +91,13 @@ p { margin: 0 0 1rem; }
   text-decoration: none;
 }
 .profiles a:hover { color: var(--accent); border-color: var(--accent); background: #fff; }
+.profiles img {
+  display: block;
+  width: 1.125rem;
+  height: 1.125rem;
+  object-fit: contain;
+}
+.profiles .profile-wordmark { width: 2.55rem; height: 1.3rem; }
 .email { margin: 0; }
 .site-footer {
   border-top: 1px solid var(--rule);
