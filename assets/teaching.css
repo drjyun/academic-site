@@ -1,11 +1,6 @@
 .teaching-page { padding-block: 2.75rem 4rem; }
 
-.teaching-hero {
-  padding: clamp(1.5rem, 6vw, 3.5rem);
-  border: 1px solid #ded9d0;
-  border-radius: .75rem;
-  background: #f6f2e9;
-}
+.teaching-hero { padding-block: clamp(.75rem, 4vw, 2rem); }
 .teaching-context {
   margin-bottom: .9rem;
   font-size: .9375rem;
@@ -85,11 +80,11 @@
 .teaching-feedback .feedback-card {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: .9rem;
-  padding: 1.2rem;
-  border-left: 3px solid #b8aba0;
-  background: #faf9f7;
+  gap: .65rem;
+  padding: .9rem 0;
+  border: 0;
+  border-top: 1px solid var(--rule);
+  border-radius: 0;
 }
 .teaching-feedback blockquote { margin: 0; }
 
