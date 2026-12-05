@@ -58,12 +58,12 @@ p { margin: 0 0 1rem; }
 }
 .portrait {
   display: block;
-  width: 10rem;
-  height: 10rem;
+  width: 11rem;
+  height: 13rem;
   margin: 0 auto 1.35rem;
   border-radius: 50%;
   object-fit: cover;
-  object-position: center 39%;
+  object-position: center 52%;
   background: var(--panel);
 }
 .bio { max-width: 39rem; margin-inline: auto; }
