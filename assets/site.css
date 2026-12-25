@@ -119,31 +119,13 @@ p { margin: 0 0 1rem; }
 .journal-name { font-style: italic; font-weight: 700; }
 .status {
   margin-inline-start: auto;
-  border: 1px solid var(--rule);
-  border-radius: .35rem;
-  padding: .13rem .5rem;
-  font-size: .875rem;
-  background: var(--panel);
+  font: italic 1.0625rem/1.3 Georgia, "Times New Roman", serif;
+  color: #484848;
 }
-.status.accepted {
-  background: #e9f7ed;
-  border-color: #add5b7;
-  color: #176334;
-  font-weight: 700;
-}
-.status.revision {
-  background: #eaf2ff;
-  border-color: #b9cff4;
-  color: #17418b;
-  font-weight: 700;
-}
+.status.accepted { color: #176334; }
+.status.revision { color: #17418b; }
 .status.under-review,
-.status.submitted {
-  background: #fff0f0;
-  border-color: #efb7bd;
-  color: #a31828;
-  font-weight: 700;
-}
+.status.submitted { color: #a31828; }
 .teaching-intro { max-width: 44rem; }
 .section-kicker, .course-code { font-size: .875rem; }
 .section-kicker { margin-bottom: .3rem; }
@@ -162,4 +144,5 @@ blockquote { margin: 0 0 .7rem; }
   .course-grid, .feedback-grid { grid-template-columns: 1fr; }
   .research-item > .research-year { flex-basis: auto; }
   .research-item > div:not(.research-year) { flex-basis: 100%; }
+  .status { margin-inline-start: 0; }
 }
